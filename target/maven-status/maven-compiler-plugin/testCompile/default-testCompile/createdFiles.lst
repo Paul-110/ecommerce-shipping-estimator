@@ -1,0 +1,15 @@
+com\example\shipping\shipping\pricing\PricingServiceTest.class
+com\example\shipping\shipping\SellerAnalyticsServiceTest.class
+com\example\shipping\shipping\ShippingControllerTest.class
+com\example\shipping\shipping\AeroplaneStrategyTest.class
+com\example\shipping\shipping\ShippingServiceTest.class
+com\example\shipping\shipping\PricingAuditServiceTest.class
+com\example\shipping\common\warehouse\WarehouseServiceTest.class
+com\example\shipping\shipping\ShippingEstimationServiceTest.class
+com\example\shipping\shipping\ModeComparisonServiceTest.class
+com\example\shipping\distance\DistanceUtilTest.class
+com\example\shipping\shipping\TruckStrategyTest.class
+com\example\shipping\shipping\ShippingServiceCachingTest.class
+com\example\shipping\shipping\MiniVanStrategyTest.class
+com\example\shipping\distance\DistanceComparisonServiceTest.class
+com\example\shipping\shipping\SystemStatusServiceTest.class
